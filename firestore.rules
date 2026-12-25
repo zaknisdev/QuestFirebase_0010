@@ -1,0 +1,21 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Aplikasi belum memakai login, jadi koleksi siswa terbuka untuk umum.
+    // Koleksi lain otomatis ditolak.
+    match /siswa/{docId} {
+      allow read, delete: if true;
+      allow create, update: if dataSiswaValid(request.resource.data);
+    }
+
+    function dataSiswaValid(data) {
+      return data.keys().hasOnly(['id', 'nama', 'alamat', 'telpon'])
+        && data.keys().hasAll(['id', 'nama', 'alamat', 'telpon'])
+        && data.id is int
+        && data.nama is string && data.nama.size() > 0 && data.nama.size() <= 100
+        && data.alamat is string && data.alamat.size() > 0 && data.alamat.size() <= 300
+        && data.telpon is string && data.telpon.size() > 0 && data.telpon.size() <= 20;
+    }
+  }
+}
