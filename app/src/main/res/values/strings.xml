@@ -1,3 +1,24 @@
 <resources>
     <string name="app_name">CobaFirebase</string>
+    <string name="back">Kembali</string>
+    <string name="entry_siswa">Entry Siswa</string>
+    <string name="edit_siswa">Edit Siswa</string>
+    <string name="detail_siswa">Detail Siswa</string>
+    <string name="loading">Loading</string>
+    <string name="gagal">Gagal memuat data</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="btn_submit">Simpan</string>
+    <string name="nama">Nama</string>
+    <string name="alamat">Alamat</string>
+    <string name="telpon">Telpon</string>
+    <string name="required_field">*Wajib diisi</string>
+    <string name="nama1">Nama :</string>
+    <string name="alamat1">Alamat :</string>
+    <string name="telpon1">Telpon :</string>
+    <string name="update">Edit Data</string>
+    <string name="delete">Hapus</string>
+    <string name="attention">Perhatian</string>
+    <string name="tanya">Apakah Anda yakin ingin menghapus data ini?</string>
+    <string name="no">Tidak</string>
+    <string name="yes">Ya</string>
 </resources>
